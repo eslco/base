@@ -46,8 +46,8 @@ DOMAIN-SUFFIX,tashuo.cc
 DOMAIN,wspri.okx.com
 DOMAIN,wspri.ouyich.biz
 DOMAIN,wspri.ouyich.show
-
 DOMAIN,wspri.okx.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,wspri.okx.com
 
 DOMAIN,jpushws.okx.com
 DOMAIN,wsdexpri.okx.com
